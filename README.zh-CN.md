@@ -14,7 +14,11 @@ billing.dry-run [prod,observability]
 
 ProfileTrace 直接使用 [Spring Boot 的 Config Data 加载器](https://docs.spring.io/spring-boot/reference/features/external-config.html) 处理 profile、导入和覆盖顺序。
 
-## 快速体验
+## 下载运行
+
+下载 [`profiletrace.jar`](https://github.com/Hhaizhr/profiletrace/releases/latest/download/profiletrace.jar)，用 Java 17 或更新版本运行 `java -jar profiletrace.jar --help`。
+
+## 从源码体验示例
 
 使用 JDK 17 或更新版本。首次构建时，Maven Wrapper 会下载 Maven。Windows 下把 `./mvnw` 换成 `mvnw.cmd`。
 

@@ -14,7 +14,11 @@ billing.dry-run [prod,observability]
 
 ProfileTrace uses [Spring Boot's Config Data loader](https://docs.spring.io/spring-boot/reference/features/external-config.html) to apply the profile order, imports, and file precedence. It runs from a single JAR and does not start your application.
 
-## Try it
+## Install
+
+Download [`profiletrace.jar`](https://github.com/Hhaizhr/profiletrace/releases/latest/download/profiletrace.jar) and run `java -jar profiletrace.jar --help` with Java 17 or newer.
+
+## Try the demo from source
 
 Build with JDK 17 or newer. The Maven Wrapper downloads Maven on the first build.
 
