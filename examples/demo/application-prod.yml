@@ -1,0 +1,5 @@
+billing:
+  dry-run: false
+  host: https://api.example.test
+  retries: 5
+  webhook-secret: ${BILLING_WEBHOOK_SECRET}

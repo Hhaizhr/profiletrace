@@ -1,0 +1,3 @@
+billing:
+  host: https://staging.example.test
+  sandbox-account: test-account

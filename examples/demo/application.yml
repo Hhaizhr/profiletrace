@@ -1,0 +1,10 @@
+spring:
+  profiles:
+    group:
+      prod: [observability]
+  config:
+    import: defaults.properties
+
+billing:
+  dry-run: true
+  endpoint: ${billing.host}/v1
